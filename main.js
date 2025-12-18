@@ -537,6 +537,7 @@ emailInput.addEventListener("input", function () {
     }
 });
 
+// method to check mob is duplicated or not
 
 function duplicatePhoneNumber(phoneValue) {
 
