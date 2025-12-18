@@ -552,3 +552,8 @@ function duplicatePhoneNumber(phoneValue) {
     return -1;
 
 }
+
+function sayHi() {
+
+    console.log("hi")
+}
