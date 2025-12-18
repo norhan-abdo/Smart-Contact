@@ -56,7 +56,7 @@ function addContact() {
         isFav: isFavValue,
         isEmerge: isEmergeValue
 
-    }
+    };
     //  name validation &  required
     if (fullNameInput.value.trim() === "") {
         showSwal("Missing Name", "Please enter your name. This field is required.");
@@ -540,19 +540,14 @@ emailInput.addEventListener("input", function () {
 
 function duplicatePhoneNumber(phoneValue) {
 
+
     for (var i = 0; i < contactArr.length; i++) {
 
         if (contactArr[i].phoneNumber === phoneValue) {
-
-
-            return contactArr[i].fullName
-        }
-
-        else {
-
-            return -1
+            return contactArr[i].fullName;
         }
     }
+
+    return -1;
+
 }
-
-
